@@ -5,7 +5,7 @@
 </p>
 
 <h1 align='center'>
-  FreeShow
+  Firehouse Present
 </h1>
 
 <p align='center'>
