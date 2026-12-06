@@ -9,7 +9,7 @@
 </h1>
 
 <p align='center'>
-  FreeShow is a free software with a user-friendly interface that offers powerful features for creating and editing slideshows. 
+  Firehouse Present is a free software with a user-friendly interface that offers powerful features for creating and editing slideshows. This software us used in Firehouse Kids Ministry events.
 </p>
 
 <p align='center'>
