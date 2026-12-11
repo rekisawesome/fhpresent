@@ -21,7 +21,7 @@
 </p>
 <br />
 
-## Get Started Using FreeShow
+## Get Started Using Firehouse Present (Credits to ChurchApps's Freeshow for the video)
 
 [![](https://markdown-videos.vercel.app/youtube/9_1lUNcrU1w)](https://youtu.be/9_1lUNcrU1w)
 
