@@ -64,6 +64,6 @@ You are welcome to contribute to the code!
 6. In the terminal, run: `npm install`
 7. To start the app, run: `npm start`
 
-## Join us on Slack
+## This app was made with the help of AI
 
-If you would like to get involved contributing in any way, head over to our [Slack Channel](https://join.slack.com/t/livechurchsolutions/shared_invite/zt-i88etpo5-ZZhYsQwQLVclW12DKtVflg) and introduce yourself. We'd love to hear from you.
+While it was mostly coded by a human being, the developer was assisted and did use Claude by Anthropic.
